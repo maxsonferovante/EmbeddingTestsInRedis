@@ -44,3 +44,5 @@ bin/
 .gradle/
 /src/main/resources/
 /src/main/resources/models/
+.idea
+gradle/wrapper
