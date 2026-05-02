@@ -30,7 +30,7 @@ import java.util.stream.Stream;
 public class Main {
     private static final Logger logger = Logger.getLogger(Main.class.getName());
 
-    public static void main(String[] args) {
+     void main() {
         logger.info("Starting application...");
         String pdfDirectory = "src/main/resources/arquivos_pessoa"; // Diretório contendo os PDFs dos poemas
 
